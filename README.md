@@ -14,7 +14,7 @@ A luxury fashion e-commerce web application built with React and Vite. AYLIN off
 
 | Home | Collections | Cart |
 |------|-------------|------|
-| ![Home](./screenshots/home.png) | ![Collections](./screenshots/collections.png) | ![Bridal](./screenshots/bridal.png) |
+| ![Home](./screenshots/home.png) | ![Collections](./screenshots/collections.png) | ![Bridal](./screenshots/cart.png) |
 
 ---
 
@@ -145,7 +145,6 @@ The entire visual identity is driven by CSS custom properties defined in `index.
 ## ✦ Author
 
 **Rooshikaa J**
-Registration No: 24BCE2657
 VIT University — B.Tech Computer Science & Engineering
 
 ---
